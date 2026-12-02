@@ -3,213 +3,830 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chain2025 Node-Infrastruktur von CoreCraft Genesis: deterministische Systeme, Audit-Transparenz und reproduzierbare Artefakte.">
+  <meta
+    name="description"
+    content="Chain2025 Node-Infrastruktur von CoreCraft Genesis: deterministische Systeme, Audit-Transparenz und reproduzierbare Artefakte."
+  >
   <meta name="theme-color" content="#07111f">
+
   <title>Chain2025 Node | CoreCraft Genesis</title>
+
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <a class="skip-link" href="#main">
+    Zum Inhalt springen
+  </a>
 
   <header class="site-header" id="top">
     <div class="container nav-wrap">
-      <a class="brand" href="https://corecraftgenesis.ch/" aria-label="CoreCraft Genesis Startseite">
+
+      <a
+        class="brand"
+        href="https://corecraftgenesis.ch/"
+        aria-label="CoreCraft Genesis Startseite"
+      >
         <span class="brand-mark" aria-hidden="true"></span>
+
         <span>
           <strong>CoreCraft Genesis</strong>
           <small>Node Infrastructure</small>
         </span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span></span><span></span><span></span>
-        <span class="sr-only">Navigation öffnen</span>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+
+        <span class="sr-only">
+          Navigation öffnen
+        </span>
       </button>
 
-      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+      <nav
+        class="site-nav"
+        id="site-nav"
+        aria-label="Hauptnavigation"
+      >
         <a href="#ecosystem">Ecosystem</a>
         <a href="#infrastructure">Infrastruktur</a>
         <a href="#audit">Audit</a>
         <a href="#artifacts">Artefakte</a>
         <a class="nav-cta" href="#status">Node Status</a>
       </nav>
+
     </div>
   </header>
 
   <main id="main">
+
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+
     <section class="hero">
+
       <div class="orb orb-one"></div>
       <div class="orb orb-two"></div>
+
       <div class="container hero-grid">
+
         <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-dot"></span> Chain2025 Infrastructure</div>
-          <h1>Deterministische Infrastruktur für <span>auditierbare Systeme.</span></h1>
-          <p class="hero-text">Chain2025 verbindet modulare Blockchain-Entwicklung, reproduzierbare Artefakte, sichere Edge-Nodes und langfristige Audit-Transparenz in einer klar strukturierten Plattform.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#ecosystem">Ecosystem erkunden</a>
-            <a class="button secondary" href="#audit">Audit ansehen</a>
+
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            Chain2025 Infrastructure
           </div>
-          <ul class="hero-meta" aria-label="Plattformmerkmale">
+
+          <h1>
+            Deterministische Infrastruktur für
+            <span>auditierbare Systeme.</span>
+          </h1>
+
+          <p class="hero-text">
+            Chain2025 verbindet modulare Blockchain-Entwicklung,
+            reproduzierbare Artefakte, sichere Edge-Nodes und
+            langfristige Audit-Transparenz in einer klar
+            strukturierten Plattform.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#ecosystem">
+              Ecosystem erkunden
+            </a>
+
+            <a class="button secondary" href="#audit">
+              Audit ansehen
+            </a>
+          </div>
+
+          <ul
+            class="hero-meta"
+            aria-label="Plattformmerkmale"
+          >
             <li>Reproduzierbar</li>
             <li>Auditierbar</li>
             <li>Modular</li>
           </ul>
+
         </div>
 
-        <aside class="terminal-card reveal" id="status" aria-label="Netzwerkstatus">
+        <!-- NODE STATUS -->
+
+        <aside
+          class="terminal-card reveal"
+          id="status"
+          aria-label="Netzwerkstatus"
+        >
+
           <div class="terminal-head">
+
             <span>network.status</span>
-            <div class="terminal-dots"><i></i><i></i><i></i></div>
+
+            <div
+              class="terminal-dots"
+              aria-hidden="true"
+            >
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
           </div>
+
           <div class="terminal-body">
-            <div class="status-row"><span>Node</span><strong><i class="live"></i> Online</strong></div>
-            <div class="status-row"><span>Network</span><strong>Chain2025</strong></div>
-            <div class="status-row"><span>DNS Seed</span><strong>Available</strong></div>
-            <div class="status-row"><span>Audit Layer</span><strong>Ready</strong></div>
-            <div class="status-row"><span>Region</span><strong>Switzerland</strong></div>
+
+            <div class="status-row">
+              <span>Node</span>
+              <strong>
+                <i class="live"></i>
+                Online
+              </strong>
+            </div>
+
+            <div class="status-row">
+              <span>Network</span>
+              <strong>Chain2025</strong>
+            </div>
+
+            <div class="status-row">
+              <span>DNS Seed</span>
+              <strong>Available</strong>
+            </div>
+
+            <div class="status-row">
+              <span>Audit Layer</span>
+              <strong>Ready</strong>
+            </div>
+
+            <div class="status-row">
+              <span>Region</span>
+              <strong>Switzerland</strong>
+            </div>
+
             <div class="hash-box">
               <span>NODE IDENTITY</span>
               <code>corecraft://chain2025/node</code>
             </div>
+
           </div>
+
         </aside>
+
       </div>
     </section>
 
-    <section class="section intro" id="ecosystem">
+
+    <!-- =====================================================
+         ECOSYSTEM
+         ===================================================== -->
+
+    <section
+      class="section intro"
+      id="ecosystem"
+    >
+
       <div class="container">
+
         <div class="section-heading reveal">
-          <div><span class="kicker">01 / Ecosystem</span><h2>Eine Plattform. Vier operative Ebenen.</h2></div>
-          <p>Die technische Tiefe bleibt erhalten, wird aber in klar verständliche Bereiche gegliedert.</p>
+
+          <div>
+            <span class="kicker">
+              01 / Ecosystem
+            </span>
+
+            <h2>
+              Eine Plattform. Vier operative Ebenen.
+            </h2>
+          </div>
+
+          <p>
+            Die technische Tiefe bleibt erhalten, wird aber
+            in klar verständliche Bereiche gegliedert.
+          </p>
+
         </div>
 
         <div class="card-grid">
+
           <article class="feature-card reveal">
-            <span class="card-number">01</span><div class="icon">C25</div>
-            <h3>Chain2025</h3><p>Frameworks, Gateways, Indexer und reproduzierbare Release-Artefakte.</p>
-            <ul><li>SDK Releases</li><li>Gateway Images</li><li>Indexer Snapshots</li></ul>
+
+            <span class="card-number">01</span>
+            <div class="icon">C25</div>
+
+            <h3>Chain2025</h3>
+
+            <p>
+              Frameworks, Gateways, Indexer und
+              reproduzierbare Release-Artefakte.
+            </p>
+
+            <ul>
+              <li>SDK Releases</li>
+              <li>Gateway Images</li>
+              <li>Indexer Snapshots</li>
+            </ul>
+
           </article>
+
+
           <article class="feature-card reveal">
-            <span class="card-number">02</span><div class="icon">MC</div>
-            <h3>Mainchain</h3><p>Deterministische Audio-Infrastruktur mit überprüfbaren Session-Metadaten.</p>
-            <ul><li>Engine Core</li><li>Audio Manifest</li><li>Provenance Ledger</li></ul>
+
+            <span class="card-number">02</span>
+            <div class="icon">MC</div>
+
+            <h3>Mainchain</h3>
+
+            <p>
+              Deterministische Audio-Infrastruktur mit
+              überprüfbaren Session-Metadaten.
+            </p>
+
+            <ul>
+              <li>Engine Core</li>
+              <li>Audio Manifest</li>
+              <li>Provenance Ledger</li>
+            </ul>
+
           </article>
+
+
           <article class="feature-card reveal">
-            <span class="card-number">03</span><div class="icon">HS</div>
-            <h3>Hyperspace</h3><p>Containerisierte Laufzeitumgebungen für verteilte und synchrone Nodes.</p>
-            <ul><li>Runtime Nodes</li><li>Sync Gateway</li><li>State Recovery</li></ul>
+
+            <span class="card-number">03</span>
+            <div class="icon">HS</div>
+
+            <h3>Hyperspace</h3>
+
+            <p>
+              Containerisierte Laufzeitumgebungen für
+              verteilte und synchrone Nodes.
+            </p>
+
+            <ul>
+              <li>Runtime Nodes</li>
+              <li>Sync Gateway</li>
+              <li>State Recovery</li>
+            </ul>
+
           </article>
+
+
           <article class="feature-card reveal">
-            <span class="card-number">04</span><div class="icon">AU</div>
-            <h3>Audit</h3><p>Hash-basierte Nachvollziehbarkeit für Builds, Releases und Governance.</p>
-            <ul><li>Append-only Logs</li><li>Signed Manifests</li><li>Repro Checks</li></ul>
+
+            <span class="card-number">04</span>
+            <div class="icon">AU</div>
+
+            <h3>Audit</h3>
+
+            <p>
+              Hash-basierte Nachvollziehbarkeit für
+              Builds, Releases und Governance.
+            </p>
+
+            <ul>
+              <li>Append-only Logs</li>
+              <li>Signed Manifests</li>
+              <li>Repro Checks</li>
+            </ul>
+
           </article>
+
         </div>
       </div>
     </section>
 
-    <section class="section infrastructure" id="infrastructure">
+
+    <!-- =====================================================
+         INFRASTRUCTURE
+         ===================================================== -->
+
+    <section
+      class="section infrastructure"
+      id="infrastructure"
+    >
+
       <div class="container split-layout">
+
         <div class="section-copy reveal">
-          <span class="kicker">02 / Infrastruktur</span>
-          <h2>Vom Engineering bis zum sicheren Edge-Betrieb.</h2>
-          <p>Die Architektur verbindet Entwicklung, Veröffentlichung, Validierung und Feldbetrieb zu einem kontrollierbaren Ablauf.</p>
+
+          <span class="kicker">
+            02 / Infrastruktur
+          </span>
+
+          <h2>
+            Vom Engineering bis zum sicheren Edge-Betrieb.
+          </h2>
+
+          <p>
+            Die Architektur verbindet Entwicklung,
+            Veröffentlichung, Validierung und Feldbetrieb
+            zu einem kontrollierbaren Ablauf.
+          </p>
+
           <div class="capability-list">
-            <div><span>01</span><p><strong>Deterministische Builds</strong><small>Definierte Toolchains und reproduzierbare Ergebnisse.</small></p></div>
-            <div><span>02</span><p><strong>Secure Transport</strong><small>Verschlüsselte Kommunikationskanäle und klare Zugriffsgrenzen.</small></p></div>
-            <div><span>03</span><p><strong>Edge Continuity</strong><small>Resilienter Betrieb und kontrollierte Datenweiterleitung.</small></p></div>
+
+            <div>
+              <span>01</span>
+
+              <p>
+                <strong>Deterministische Builds</strong>
+                <small>
+                  Definierte Toolchains und reproduzierbare Ergebnisse.
+                </small>
+              </p>
+            </div>
+
+            <div>
+              <span>02</span>
+
+              <p>
+                <strong>Secure Transport</strong>
+                <small>
+                  Verschlüsselte Kommunikationskanäle und
+                  klare Zugriffsgrenzen.
+                </small>
+              </p>
+            </div>
+
+            <div>
+              <span>03</span>
+
+              <p>
+                <strong>Edge Continuity</strong>
+                <small>
+                  Resilienter Betrieb und kontrollierte
+                  Datenweiterleitung.
+                </small>
+              </p>
+            </div>
+
           </div>
+
         </div>
 
-        <div class="network-map reveal" aria-label="Schematische Netzwerkarchitektur">
-          <div class="network-label">SYSTEM TOPOLOGY</div>
-          <div class="node root"><span>CoreCraft</span><small>Genesis</small></div>
+
+        <!-- NETWORK TOPOLOGY -->
+
+        <div
+          class="network-map reveal"
+          aria-label="Schematische Netzwerkarchitektur"
+        >
+
+          <div class="network-label">
+            SYSTEM TOPOLOGY
+          </div>
+
+          <div class="node root">
+            <span>CoreCraft</span>
+            <small>Genesis</small>
+          </div>
+
           <div class="connector vertical one"></div>
-          <div class="node hub"><span>Chain2025</span><small>Core Network</small></div>
+
+          <div class="node hub">
+            <span>Chain2025</span>
+            <small>Core Network</small>
+          </div>
+
           <div class="connector vertical two"></div>
           <div class="connector horizontal"></div>
-          <div class="node child child-a"><span>Audit</span><small>Verify</small></div>
-          <div class="node child child-b"><span>Mainchain</span><small>Runtime</small></div>
-          <div class="node child child-c"><span>Edge</span><small>Nodes</small></div>
+
+          <div class="node child child-a">
+            <span>Audit</span>
+            <small>Verify</small>
+          </div>
+
+          <div class="node child child-b">
+            <span>Mainchain</span>
+            <small>Runtime</small>
+          </div>
+
+          <div class="node child child-c">
+            <span>Edge</span>
+            <small>Nodes</small>
+          </div>
+
         </div>
+
       </div>
     </section>
 
-    <section class="section audit" id="audit">
+
+    <!-- =====================================================
+         AUDIT
+         ===================================================== -->
+
+    <section
+      class="section audit"
+      id="audit"
+    >
+
       <div class="container audit-grid">
+
         <div class="audit-panel reveal">
-          <span class="kicker">03 / Audit Transparency</span>
-          <h2>Integrität wird sichtbar.</h2>
-          <p>Jeder Schritt folgt einer nachvollziehbaren Kette. Der Status wird nicht nur behauptet, sondern über Manifeste, Signaturen und Prüfergebnisse dokumentiert.</p>
+
+          <span class="kicker">
+            03 / Audit Transparency
+          </span>
+
+          <h2>
+            Integrität wird sichtbar.
+          </h2>
+
+          <p>
+            Jeder Schritt folgt einer nachvollziehbaren Kette.
+            Der Status wird nicht nur behauptet, sondern über
+            Manifeste, Signaturen und Prüfergebnisse dokumentiert.
+          </p>
+
           <div class="audit-status">
-            <div><i>✓</i><span><strong>Manifest</strong><small>Struktur bereit</small></span></div>
-            <div><i>✓</i><span><strong>Release Hashes</strong><small>Prüfung vorgesehen</small></span></div>
-            <div><i>✓</i><span><strong>DNS Seed</strong><small>Endpoint konfiguriert</small></span></div>
-            <div><i>✓</i><span><strong>Transport</strong><small>TLS-gesicherter Zugriff</small></span></div>
+
+            <div>
+              <i>✓</i>
+
+              <span>
+                <strong>Manifest</strong>
+                <small>Struktur bereit</small>
+              </span>
+            </div>
+
+            <div>
+              <i>✓</i>
+
+              <span>
+                <strong>Release Hashes</strong>
+                <small>Prüfung vorgesehen</small>
+              </span>
+            </div>
+
+            <div>
+              <i>✓</i>
+
+              <span>
+                <strong>DNS Seed</strong>
+                <small>Endpoint konfiguriert</small>
+              </span>
+            </div>
+
+            <div>
+              <i>✓</i>
+
+              <span>
+                <strong>Transport</strong>
+                <small>TLS-gesicherter Zugriff</small>
+              </span>
+            </div>
+
           </div>
+
         </div>
+
+
+        <!-- AUDIT WORKFLOW -->
 
         <div class="workflow reveal">
-          <span class="workflow-title">AUDIT WORKFLOW</span>
-          <div class="flow-step"><b>01</b><div><strong>Build</strong><small>Artefakt reproduzierbar erzeugen</small></div></div>
+
+          <span class="workflow-title">
+            AUDIT WORKFLOW
+          </span>
+
+          <div class="flow-step">
+            <b>01</b>
+
+            <div>
+              <strong>Build</strong>
+              <small>Artefakt reproduzierbar erzeugen</small>
+            </div>
+          </div>
+
           <div class="flow-line"></div>
-          <div class="flow-step"><b>02</b><div><strong>Sign</strong><small>Manifest und Hash signieren</small></div></div>
+
+          <div class="flow-step">
+            <b>02</b>
+
+            <div>
+              <strong>Sign</strong>
+              <small>Manifest und Hash signieren</small>
+            </div>
+          </div>
+
           <div class="flow-line"></div>
-          <div class="flow-step"><b>03</b><div><strong>Publish</strong><small>Versioniert veröffentlichen</small></div></div>
+
+          <div class="flow-step">
+            <b>03</b>
+
+            <div>
+              <strong>Publish</strong>
+              <small>Versioniert veröffentlichen</small>
+            </div>
+          </div>
+
           <div class="flow-line"></div>
-          <div class="flow-step"><b>04</b><div><strong>Verify</strong><small>Ergebnis unabhängig prüfen</small></div></div>
+
+          <div class="flow-step">
+            <b>04</b>
+
+            <div>
+              <strong>Verify</strong>
+              <small>Ergebnis unabhängig prüfen</small>
+            </div>
+          </div>
+
         </div>
+
       </div>
     </section>
 
-    <section class="section artifacts" id="artifacts">
+
+    <!-- =====================================================
+         ARTIFACTS
+         ===================================================== -->
+
+    <section
+      class="section artifacts"
+      id="artifacts"
+    >
+
       <div class="container">
+
         <div class="section-heading reveal">
-          <div><span class="kicker">04 / Artefakte</span><h2>Technische Ressourcen, sauber geordnet.</h2></div>
-          <p>Ersetze die markierten Platzhalter durch deine echten Repository-, Manifest- und Download-Adressen.</p>
+
+          <div>
+            <span class="kicker">
+              04 / Artefakte
+            </span>
+
+            <h2>
+              Technische Ressourcen, sauber geordnet.
+            </h2>
+          </div>
+
+          <p>
+            Die Ressourcen werden mit ihren jeweiligen
+            Repository-, Manifest- und Download-Adressen verbunden.
+          </p>
+
         </div>
+
         <div class="resource-list">
-          <a class="resource reveal" href="#" aria-label="Manifest Platzhalter"><span class="resource-type">JSON</span><span><strong>chain2025.manifest.json</strong><small>Chain-Parameter, Metadaten und Hashes</small></span><b>↗</b></a>
-          <a class="resource reveal" href="#" aria-label="SDK Releases Platzhalter"><span class="resource-type">SDK</span><span><strong>SDK Releases</strong><small>Rust, Go und TypeScript Builds</small></span><b>↗</b></a>
-          <a class="resource reveal" href="#" aria-label="Audit Logs Platzhalter"><span class="resource-type">LOG</span><span><strong>Audit Logs</strong><small>Append-only Ereignisprotokolle</small></span><b>↗</b></a>
-          <a class="resource reveal" href="#" aria-label="Snapshots Platzhalter"><span class="resource-type">DAT</span><span><strong>Indexer Snapshots</strong><small>Signierte und versionierte Index-Dumps</small></span><b>↗</b></a>
+
+          <a
+            class="resource reveal"
+            href="#"
+            aria-label="Manifest"
+          >
+            <span class="resource-type">JSON</span>
+
+            <span>
+              <strong>chain2025.manifest.json</strong>
+              <small>Chain-Parameter, Metadaten und Hashes</small>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
+
+          <a
+            class="resource reveal"
+            href="#"
+            aria-label="SDK Releases"
+          >
+            <span class="resource-type">SDK</span>
+
+            <span>
+              <strong>SDK Releases</strong>
+              <small>Rust, Go und TypeScript Builds</small>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
+
+          <a
+            class="resource reveal"
+            href="#"
+            aria-label="Audit Logs"
+          >
+            <span class="resource-type">LOG</span>
+
+            <span>
+              <strong>Audit Logs</strong>
+              <small>Append-only Ereignisprotokolle</small>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
+
+          <a
+            class="resource reveal"
+            href="#"
+            aria-label="Indexer Snapshots"
+          >
+            <span class="resource-type">DAT</span>
+
+            <span>
+              <strong>Indexer Snapshots</strong>
+              <small>
+                Signierte und versionierte Index-Dumps
+              </small>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
         </div>
+
       </div>
     </section>
+
+
+    <!-- =====================================================
+         CTA
+         ===================================================== -->
 
     <section class="cta-section">
+
       <div class="container cta-box reveal">
-        <div><span class="kicker">CoreCraft Genesis</span><h2>Engineering für transparente, reproduzierbare Systeme.</h2></div>
-        <a class="button primary" href="https://corecraftgenesis.ch/">Hauptplattform öffnen</a>
+
+        <div>
+          <span class="kicker">
+            CoreCraft Genesis
+          </span>
+
+          <h2>
+            Engineering für transparente,
+            reproduzierbare Systeme.
+          </h2>
+        </div>
+
+        <a
+          class="button primary"
+          href="https://corecraftgenesis.ch/"
+        >
+          Hauptplattform öffnen
+        </a>
+
       </div>
+
     </section>
+
   </main>
 
+
+  <!-- =======================================================
+       FOOTER
+       ======================================================= -->
+
   <footer class="site-footer">
+
     <div class="container footer-grid">
-      <div><a class="brand footer-brand" href="#top"><span class="brand-mark"></span><span><strong>CoreCraft Genesis</strong><small>Chain2025 Node</small></span></a><p>Deterministic Systems · Digital Infrastructure · Audit Transparency</p></div>
-      <div class="footer-links"><strong>Navigation</strong><a href="#ecosystem">Ecosystem</a><a href="#infrastructure">Infrastruktur</a><a href="#audit">Audit</a></div>
-      <div class="footer-links"><strong>Platforms</strong><a href="https://corecraftgenesis.ch/">CoreCraft Genesis</a><a href="https://node.corecraftgenesis.ch/">Node Platform</a></div>
+
+      <div>
+
+        <a
+          class="brand footer-brand"
+          href="#top"
+        >
+          <span class="brand-mark" aria-hidden="true"></span>
+
+          <span>
+            <strong>CoreCraft Genesis</strong>
+            <small>Chain2025 Node</small>
+          </span>
+        </a>
+
+        <p>
+          Deterministic Systems · Digital Infrastructure ·
+          Audit Transparency
+        </p>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <strong>Navigation</strong>
+
+        <a href="#ecosystem">
+          Ecosystem
+        </a>
+
+        <a href="#infrastructure">
+          Infrastruktur
+        </a>
+
+        <a href="#audit">
+          Audit
+        </a>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <strong>Platforms</strong>
+
+        <a href="https://corecraftgenesis.ch/">
+          CoreCraft Genesis
+        </a>
+
+        <a href="https://node.corecraftgenesis.ch/">
+          Node Platform
+        </a>
+
+      </div>
+
     </div>
-    <div class="container footer-bottom"><span>© 2026 CoreCraft Genesis</span><span>EngineCore · Genesis Intelligence</span></div>
+
+    <div class="container footer-bottom">
+
+      <span>
+        © 2026 CoreCraft Genesis
+      </span>
+
+      <span>
+        EngineCore · Genesis Intelligence
+      </span>
+
+    </div>
+
   </footer>
+
+
+  <!-- =======================================================
+       INTERACTION
+       ======================================================= -->
 
   <script>
     const toggle = document.querySelector('.nav-toggle');
     const nav = document.querySelector('.site-nav');
-    toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!open));
-      nav.classList.toggle('open');
-    });
-    document.querySelectorAll('.site-nav a').forEach(a => a.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }));
-    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add('visible');
-    }), { threshold: .12 });
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open =
+          toggle.getAttribute('aria-expanded') === 'true';
+
+        toggle.setAttribute(
+          'aria-expanded',
+          String(!open)
+        );
+
+        nav.classList.toggle('open');
+      });
+
+      document
+        .querySelectorAll('.site-nav a')
+        .forEach((link) => {
+          link.addEventListener('click', () => {
+            nav.classList.remove('open');
+
+            toggle.setAttribute(
+              'aria-expanded',
+              'false'
+            );
+          });
+        });
+    }
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+      document
+        .querySelectorAll('.reveal')
+        .forEach((element) => {
+          observer.observe(element);
+        });
+    }
+    else {
+      document
+        .querySelectorAll('.reveal')
+        .forEach((element) => {
+          element.classList.add('visible');
+        });
+    }
   </script>
+
 </body>
 </html>
