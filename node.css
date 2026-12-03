@@ -1,0 +1,63 @@
+$CssFile = 'C:\node.corecraftgenesis.ch\node.css'
+$Css = Get-Content -LiteralPath $CssFile -Raw
+
+if (-not $Css.Contains('.node-button')) {
+
+    $ButtonCss = @'
+
+/* ============================================================
+   NODE-AKTIONEN
+   ============================================================ */
+
+.node-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 32px;
+}
+
+.node-button {
+  min-height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 11px 18px;
+
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+
+  background: var(--blue);
+  color: #001326;
+
+  font-weight: 750;
+
+  transition:
+    transform .18s ease,
+    background .18s ease;
+}
+
+.node-button:hover {
+  transform: translateY(-2px);
+  background: var(--blue-light);
+}
+
+.node-button:focus-visible {
+  outline: 3px solid var(--blue-light);
+  outline-offset: 3px;
+}
+
+'@
+
+    $Css = $Css.TrimEnd("`r","`n") + "`r`n" + $ButtonCss
+
+    [IO.File]::WriteAllText(
+        $CssFile,
+        $Css.TrimEnd("`r","`n") + "`r`n",
+        [Text.UTF8Encoding]::new($false)
+    )
+
+    Write-Host '[ADDED] node-button CSS' -ForegroundColor Green
+}
