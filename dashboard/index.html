@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Chain2025 Network Dashboard | CoreCraft Genesis</title>
+
+  <meta
+    name="description"
+    content="Chain2025 Network Dashboard mit Node-Status, Netzwerkkennzahlen und historischen QBFT-Testnachweisen."
+  >
+
+  <link rel="stylesheet" href="../styles.css">
+
+    <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+
+<body>
+
+<main id="main" class="dashboard">
+
+  <div class="container">
+
+    <header class="dashboard-header">
+
+      <span class="eyebrow">
+        CHAIN2025 NETWORK INFRASTRUCTURE
+      </span>
+
+      <h1>Network Dashboard</h1>
+
+      <p class="dashboard-description">
+        Technische Netzwerkübersicht für Chain2025.
+        Aktuelle Messwerte und historische Testergebnisse
+        werden getrennt dargestellt.
+      </p>
+
+    </header>
+
+    <nav class="dashboard-nav" aria-label="Dashboard-Navigation">
+      <a href="../">Node-Hauptseite</a>
+      <a href="#live-monitoring">Live Monitoring</a>
+      <a href="#historical-verification">Historical Verification</a>
+    </nav>
+
+    <!-- LIVE MONITORING -->
+
+    <section
+      class="dashboard-section"
+      id="live-monitoring"
+      aria-labelledby="live-heading"
+    >
+
+      <h2 id="live-heading">Live Network Monitoring</h2>
+
+      <div class="dashboard-grid">
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Network</span>
+          <strong class="dashboard-value" id="dashboard-network">
+            Chain2025
+          </strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Node Status</span>
+          <strong class="dashboard-value" id="dashboard-node-status">
+            Unbekannt
+          </strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Current Block Height</span>
+          <strong class="dashboard-value" id="dashboard-block-height">
+            Unbekannt
+          </strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Peer Count</span>
+          <strong class="dashboard-value" id="dashboard-peer-count">
+            Unbekannt
+          </strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">DNS Seed</span>
+          <strong class="dashboard-value" id="dashboard-dns-status">
+            Unbekannt
+          </strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Last Check</span>
+          <strong class="dashboard-value" id="dashboard-checked-at">
+            Keine gültige Messung
+          </strong>
+        </article>
+
+      </div>
+
+      <p class="dashboard-disclaimer">
+        Live-Messwerte werden erst nach erfolgreicher
+        Datenvalidierung angezeigt. Fehlende oder veraltete
+        Informationen sind kein Nachweis eines aktiven Nodes.
+      </p>
+
+    </section>
+
+    <!-- HISTORICAL VERIFICATION -->
+
+    <section
+      class="dashboard-section"
+      id="historical-verification"
+      aria-labelledby="verification-heading"
+    >
+
+      <h2 id="verification-heading">
+        Historical Network Verification
+      </h2>
+
+      <div class="dashboard-grid">
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Chain-ID</span>
+          <strong class="dashboard-value" id="dashboard-chain-id">Unbekannt</strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Consensus</span>
+          <strong class="dashboard-value" id="dashboard-consensus">Unbekannt</strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Validators Tested</span>
+          <strong class="dashboard-value" id="dashboard-validators">Unbekannt</strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Historical Block Height</span>
+          <strong class="dashboard-value" id="dashboard-historical-height">Unbekannt</strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Peer Connectivity</span>
+          <strong class="dashboard-value" id="dashboard-peer-verification">Unbekannt</strong>
+        </article>
+
+        <article class="dashboard-card">
+          <span class="dashboard-label">Controlled Shutdown</span>
+          <strong class="dashboard-value" id="dashboard-shutdown">Unbekannt</strong>
+        </article>
+
+      </div>
+
+      <p class="dashboard-disclaimer">
+        Historische Phase-1-Ergebnisse aus berichteten
+        Chain2025-Tests. Die Originalnachweise wurden
+        hier noch nicht unabhängig verifiziert.
+        Diese Angaben bestätigen keinen aktuellen Node-Betrieb.
+      </p>
+
+    </section>
+
+    <footer class="dashboard-footer">
+      CoreCraft Genesis / Chain2025 Network Dashboard V1.0
+      <br>
+      P3-01A: HTML-Grundstruktur
+    </footer>
+
+  </div>
+
+</main>
+
+  <script src="../scripts/dashboard.js" defer></script>
+</body>
+</html>

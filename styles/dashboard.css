@@ -1,0 +1,171 @@
+.dashboard {
+      min-height: 100vh;
+      padding: 70px 0 100px;
+      background: #06101c;
+      color: #e5f3ff;
+    }
+
+    .dashboard-header {
+      margin-bottom: 45px;
+    }
+
+    .dashboard-header h1 {
+      margin: 20px 0;
+      font-size: clamp(2.4rem, 5vw, 4.5rem);
+    }
+
+    .dashboard-description {
+      max-width: 720px;
+      color: #9db2c5;
+      line-height: 1.7;
+    }
+
+    .dashboard-nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 45px;
+    }
+
+    .dashboard-nav a {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 1px solid rgba(85,221,255,.25);
+      border-radius: 10px;
+      color: #85cfff;
+      text-decoration: none;
+    }
+
+    .dashboard-nav a:hover,
+    .dashboard-nav a:focus-visible {
+      background: rgba(85,221,255,.08);
+    }
+
+    .dashboard-section {
+      margin-top: 55px;
+    }
+
+    .dashboard-section h2 {
+      margin-bottom: 25px;
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .dashboard-card {
+      min-width: 0;
+      padding: 26px;
+      border: 1px solid rgba(85,221,255,.15);
+      border-radius: 16px;
+      background: rgba(12,28,45,.85);
+    }
+
+    .dashboard-label {
+      display: block;
+      margin-bottom: 16px;
+      color: #91abc3;
+      font-size: .82rem;
+    }
+
+    .dashboard-value {
+      display: block;
+      color: #e5f3ff;
+      font-size: clamp(1.25rem, 2.5vw, 2rem);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .dashboard-note {
+      margin-top: 14px;
+      color: #91abc3;
+      font-size: .75rem;
+      line-height: 1.6;
+    }
+
+    .dashboard-disclaimer {
+      margin-top: 30px;
+      padding: 20px;
+      border-left: 3px solid #55ddff;
+      background: rgba(85,221,255,.04);
+      color: #a9bfd3;
+      line-height: 1.7;
+    }
+
+    .dashboard-footer {
+      margin-top: 75px;
+      padding-top: 25px;
+      border-top: 1px solid rgba(255,255,255,.1);
+      color: #91abc3;
+      font-size: .8rem;
+    }
+
+    @media (max-width: 900px) {
+      .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .dashboard {
+        padding-top: 40px;
+      }
+
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .dashboard-card {
+        padding: 20px;
+      }
+    }
+/* =========================================================
+   CHAIN2025 P3-01E STATUS STATES
+   ========================================================= */
+
+.dashboard-value[data-status="online"] {
+  color: #49e3a7;
+}
+
+.dashboard-value[data-status="offline"] {
+  color: #ff7373;
+}
+
+.dashboard-value[data-status="degraded"] {
+  color: #ffd166;
+}
+
+.dashboard-value[data-status="unknown"] {
+  color: #91abc3;
+}
+
+.dashboard-value[data-status="stale"] {
+  color: #ffb86b;
+}
+
+.dashboard-value[data-status="historical"] {
+  color: #85cfff;
+}
+
+.dashboard-card:has(.dashboard-value[data-status="online"]) {
+  border-color: rgba(73,227,167,.35);
+}
+
+.dashboard-card:has(.dashboard-value[data-status="offline"]) {
+  border-color: rgba(255,115,115,.35);
+}
+
+.dashboard-card:has(.dashboard-value[data-status="degraded"]) {
+  border-color: rgba(255,209,102,.35);
+}
+
+.dashboard-card:has(.dashboard-value[data-status="stale"]) {
+  border-color: rgba(255,184,107,.35);
+}
+
+.dashboard-card:has(.dashboard-value[data-status="historical"]) {
+  border-color: rgba(133,207,255,.22);
+}
