@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "project": "CoreCraft Genesis",
+  "network": "Chain2025",
+  "verificationType": "historical-phase1",
+  "evidenceSource": "user-reported-phase1-test-results",
+  "verificationStatus": "technical-criteria-met",
+  "phase": {
+    "id": "P1",
+    "name": "Chain2025 Phase 1",
+    "status": "completed"
+  },
+  "blockchain": {
+    "chainId": 2025001,
+    "consensus": "QBFT",
+    "verifiedBlockHeight": 19,
+    "identicalBlockHash": true
+  },
+  "validators": {
+    "expectedCount": 4,
+    "testedCount": 4,
+    "simultaneousOperation": true,
+    "fullPeerConnectivity": true,
+    "blockProduction": true,
+    "controlledShutdown": true
+  },
+  "shutdown": {
+    "testId": "P1-02K-12G",
+    "result": "PASS",
+    "registeredWorkersStopped": true,
+    "networkPortsReleased": true,
+    "verifyStopped": "PASS"
+  },
+  "acceptanceCriteria": [
+    {
+      "id": "AC-01",
+      "name": "Four validators running simultaneously",
+      "result": "PASS"
+    },
+    {
+      "id": "AC-02",
+      "name": "Full peer connectivity",
+      "result": "PASS"
+    },
+    {
+      "id": "AC-03",
+      "name": "QBFT block production",
+      "result": "PASS"
+    },
+    {
+      "id": "AC-04",
+      "name": "Controlled shutdown",
+      "result": "PASS"
+    }
+  ],
+  "evidence": {
+    "reportPath": null,
+    "archivePath": null,
+    "reportSha256": null,
+    "manifestSha256": null,
+    "independentlyVerified": false
+  },
+  "monitoring": {
+    "liveStatusIncluded": false,
+    "currentNodeStatus": "not-applicable"
+  },
+  "notes": [
+    "Historical verification only.",
+    "Results are based on reported Phase 1 test outputs.",
+    "This document does not prove current node availability.",
+    "Evidence references and hashes must be verified separately."
+  ]
+}

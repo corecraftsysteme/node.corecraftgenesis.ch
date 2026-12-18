@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "network": "Chain2025",
+  "node": {
+    "status": "unknown",
+    "blockHeight": null,
+    "peerCount": null
+  },
+  "dnsSeed": {
+    "status": "unknown"
+  },
+  "auditLayer": {
+    "status": "unknown"
+  },
+  "region": "Switzerland",
+  "checkedAt": "2026-12-18T21:58:59.9704869Z"
+}

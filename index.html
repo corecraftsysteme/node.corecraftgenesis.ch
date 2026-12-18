@@ -12,6 +12,7 @@
   <title>Chain2025 Node | CoreCraft Genesis</title>
 
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles/verification.css">
 </head>
 
 <body>
@@ -146,30 +147,31 @@
 
             <div class="status-row">
               <span>Node</span>
-              <strong>
-                <i class="live"></i>
-                Online
-              </strong>
+              <strong id="node-status">Unbekannt</strong>
             </div>
 
             <div class="status-row">
               <span>Network</span>
-              <strong>Chain2025</strong>
+              <strong id="network-name">Chain2025</strong>
             </div>
 
             <div class="status-row">
               <span>DNS Seed</span>
-              <strong>Available</strong>
+              <strong id="dns-status">Unbekannt</strong>
             </div>
 
             <div class="status-row">
               <span>Audit Layer</span>
-              <strong>Ready</strong>
+              <strong id="audit-status">Unbekannt</strong>
             </div>
 
             <div class="status-row">
               <span>Region</span>
-              <strong>Switzerland</strong>
+              <strong id="region-name">Switzerland</strong>
+</div>
+<div class="status-row">
+  <span>Letzte Prüfung</span>
+  <strong id="status-checked-at">Keine gültige Messung</strong>
             </div>
 
             <div class="hash-box">
@@ -551,7 +553,70 @@
          ARTIFACTS
          ===================================================== -->
 
-    <section
+    <section class="section verification-section" id="network-verification">
+  <div class="container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">CHAIN2025 NETWORK VERIFICATION</span>
+        <h2>Historische Netzwerkprüfung</h2>
+        <p>
+          Dokumentierte Ergebnisse der Chain2025-Phase 1.
+          Diese Angaben sind keine Live-Messungen.
+        </p>
+      </div>
+    </div>
+
+    <div class="verification-panel">
+
+      <div class="verification-header">
+        <span>PHASE 1 / QBFT</span>
+        <strong id="verification-state">Wird geladen</strong>
+      </div>
+
+      <div class="verification-grid">
+
+        <div class="verification-item">
+          <span>Validatoren getestet</span>
+          <strong id="verification-validators">Unbekannt</strong>
+        </div>
+
+        <div class="verification-item">
+          <span>Konsens</span>
+          <strong id="verification-consensus">Unbekannt</strong>
+        </div>
+
+        <div class="verification-item">
+          <span>Chain-ID</span>
+          <strong id="verification-chainid">Unbekannt</strong>
+        </div>
+
+        <div class="verification-item">
+          <span>Bestätigte Blockhöhe</span>
+          <strong id="verification-height">Unbekannt</strong>
+        </div>
+
+        <div class="verification-item">
+          <span>Peer-Verbindungen</span>
+          <strong id="verification-peers">Unbekannt</strong>
+        </div>
+
+        <div class="verification-item">
+          <span>Kontrollierter Shutdown</span>
+          <strong id="verification-shutdown">Unbekannt</strong>
+        </div>
+
+      </div>
+
+      <p class="verification-disclaimer" id="verification-disclaimer">
+        Historische Testdaten werden geladen.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+<section
       class="section artifacts"
       id="artifacts"
     >
@@ -812,5 +877,7 @@
     }
   </script>
 
+  <script src="/scripts/node-status.js" defer></script>
+  <script src="/scripts/verification.js" defer></script>
 </body>
 </html>
